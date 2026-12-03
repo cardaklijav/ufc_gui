@@ -143,7 +143,8 @@ class UfcPredictor:
         f1 = self.fighters[name1]
         f2 = self.fighters[name2]
         if weight_class is None:
-            weight_class = f1.get("weight_class") or f2.get("weight_class")
+            wcs = sorted(w for w in (f1.get("weight_class"), f2.get("weight_class")) if w)
+            weight_class = wcs[0] if wcs else None
 
         row_a = self.build_feature_row(f1, f2, weight_class, title_bout, no_of_rounds)
         row_b = self.build_feature_row(f2, f1, weight_class, title_bout, no_of_rounds)
