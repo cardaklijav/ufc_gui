@@ -325,6 +325,15 @@ class TestExplanationTexts:
         text = self.explain(predictor, {"match_weightclass_rank": 3.0}, {"match_weightclass_rank": 0.0})
         assert "rank" not in text
 
+    def test_rank_comparison_is_in_english(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 2.0}, {"match_weightclass_rank": 7.0})
+        assert "(#2) than Underdog (#7)" in text
+
+    def test_both_on_losing_streaks(self, predictor):
+        text = self.explain(predictor, {"current_lose_streak": 1.0}, {"current_lose_streak": 3.0})
+        assert "Underdog has lost the last 3" in text
+        assert "Favorite has lost 1." in text
+
 
 # ---------------------------------------------------------------------------
 # Fighter database

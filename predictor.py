@@ -210,7 +210,9 @@ class UfcPredictor:
         maybe_add("lose_streak_dif", other.get("current_lose_streak"), favored.get("current_lose_streak"),
                    True, 1,
                    lambda g: f"{other_name} has lost the last {int(other.get('current_lose_streak'))} "
-                             f"matches in a row, while {fav_name} is not on a losing streak.")
+                             f"matches in a row, while {fav_name} "
+                             + (f"has lost {int(favored.get('current_lose_streak'))}."
+                                if favored.get("current_lose_streak") else "is not on a losing streak."))
 
         maybe_add("reach_dif", favored.get("reach_cms"), other.get("reach_cms"),
                    True, 3,
@@ -259,7 +261,7 @@ class UfcPredictor:
         elif rank_fav is not None and rank_other is not None and rank_fav < rank_other:
             candidates.append((importances.get("rank_dif", 0) + 0.05,
                                f"{fav_name} has a higher rank in his category (#{int(rank_fav)}) "
-                               f"od {other_name} (#{int(rank_other)})."))
+                               f"than {other_name} (#{int(rank_other)})."))
         elif rank_fav is not None and rank_other is None:
             candidates.append((importances.get("rank_dif", 0) + 0.05,
                                f"{fav_name} is ranked top 15 in his category, and {other_name} isn't."))
@@ -267,8 +269,8 @@ class UfcPredictor:
         candidates.sort(key=lambda x: -x[0])
         top = [text for _, text in candidates[:4]]
         if not top:
-            top = ["The model hasn't found huge differences in key metrics "
-                   "The match is evaluated to be very even"]
+            top = ["The model hasn't found huge differences in key metrics. "
+                   "The match is evaluated to be very even."]
         return top
 
 if __name__ == "__main__":

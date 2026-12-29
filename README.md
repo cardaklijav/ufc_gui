@@ -37,7 +37,7 @@ ufc_gui/
 ├── gui.py                # desktop UI (CustomTkinter)
 ├── predictor.py          # feature construction, model loading, prediction logic
 ├── build_fighter_db.py   # one-time script that builds data/fighters.json
-├── test_predictor.py     # pytest unit and integration tests (25 tests)
+├── test_predictor.py     # pytest unit and integration tests (31 tests)
 ├── UFCPredictor.spec     # PyInstaller configuration
 ├── requirements.txt
 ├── models/               # copies of the UFCmodel Kaggle model artifacts
@@ -67,7 +67,7 @@ pip install pytest
 pytest test_predictor.py -v
 ```
 
-The 25 tests cover feature sign conventions, one-hot encoding, rank and gender handling, and, against the real model, order independence, valid probabilities and the cross-division adjustment.
+The 31 tests cover feature sign conventions, one-hot encoding, rank and gender handling, explanation texts, the fighter database, and, against the real model, order independence, valid probabilities and the cross-division adjustment.
 
 ## Building a standalone executable
 
