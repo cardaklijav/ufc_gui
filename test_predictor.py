@@ -3,7 +3,9 @@ Unit + integration tests for predictor.py
 
 """
 import math
+import pandas as pd
 import pytest
+from build_fighter_db import latest_records
 from predictor import UfcPredictor, WEIGHT_CLASSES, STANCES, WEIGHT_ORDER
 
 
@@ -205,6 +207,14 @@ class TestRankAndP4P:
         row = bare_predictor.build_feature_row(f1, f2, "Lightweight", False, 3)
         assert row["rank_dif"] == 0
 
+    def test_champion_rank_zero_is_not_unranked(self, bare_predictor):
+        # The dataset stores champions as rank 0, and the model was trained
+        # on that value.
+        f1 = make_fighter(match_weightclass_rank=0.0)   # champion
+        f2 = make_fighter(match_weightclass_rank=None)  # unranked
+        row = bare_predictor.build_feature_row(f1, f2, "Lightweight", False, 3)
+        assert row["rank_dif"] == 16
+
     def test_p4p_flags(self, bare_predictor):
         f1 = make_fighter(p4p_rank=3)
         f2 = make_fighter(p4p_rank=None)
@@ -294,3 +304,51 @@ class TestPredictIntegration:
         names = predictor.fighter_names()
         result = predictor.predict(names[0], names[1])
         assert len(result["reasons"]) > 0
+
+
+# ---------------------------------------------------------------------------
+# Explanation texts
+# ---------------------------------------------------------------------------
+
+class TestExplanationTexts:
+
+    def explain(self, predictor, favored, other):
+        f1 = make_fighter(name="Favorite", **favored)
+        f2 = make_fighter(name="Underdog", **other)
+        return " ".join(predictor.explain({}, f1, f2, 0.6, 0.4))
+
+    def test_champion_is_called_champion(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 0.0}, {"match_weightclass_rank": 3.0})
+        assert "Favorite is the champion" in text
+
+    def test_ranked_favorite_is_not_preferred_over_champion(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 3.0}, {"match_weightclass_rank": 0.0})
+        assert "rank" not in text
+
+    def test_rank_comparison_is_in_english(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 2.0}, {"match_weightclass_rank": 7.0})
+        assert "(#2) than Underdog (#7)" in text
+
+    def test_both_on_losing_streaks(self, predictor):
+        text = self.explain(predictor, {"current_lose_streak": 1.0}, {"current_lose_streak": 3.0})
+        assert "Underdog has lost the last 3" in text
+        assert "Favorite has lost 1." in text
+
+
+# ---------------------------------------------------------------------------
+# Fighter database
+# ---------------------------------------------------------------------------
+
+class TestLatestRecords:
+
+    def test_old_rank_is_dropped_but_old_stats_are_kept(self):
+        fights = pd.DataFrame([  # newest first
+            {"fighter_name": "B", "match_weightclass_rank": None, "p4p_rank": None, "Reach_cms": None},
+            {"fighter_name": "A", "match_weightclass_rank": 2.0, "p4p_rank": None, "Reach_cms": 190.0},
+            {"fighter_name": "B", "match_weightclass_rank": 5.0, "p4p_rank": 9.0, "Reach_cms": 180.0},
+        ])
+        latest = latest_records(fights).set_index("fighter_name")
+        assert pd.isna(latest.loc["B", "match_weightclass_rank"])
+        assert pd.isna(latest.loc["B", "p4p_rank"])
+        assert latest.loc["B", "Reach_cms"] == 180.0
+        assert latest.loc["A", "match_weightclass_rank"] == 2.0
