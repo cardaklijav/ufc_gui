@@ -802,7 +802,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Adriano Martins": {
@@ -1019,7 +1019,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.63,
     "avg_td_pct": 0.18,
-    "match_weightclass_rank": 6.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alan Baudot": {
@@ -1484,7 +1484,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 0.54,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alekander Volkov": {
@@ -1670,7 +1670,7 @@
     "avg_sub_att": 1.9,
     "avg_td_landed": 1.82,
     "avg_td_pct": 0.46,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alen Amedovski": {
@@ -1856,7 +1856,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 0.54,
     "avg_td_pct": 0.68,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alex Chambers": {
@@ -2104,7 +2104,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 2.35,
     "avg_td_pct": 0.38,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alex Pereira": {
@@ -2321,8 +2321,8 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 0.4,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 1.0,
-    "p4p_rank": 3.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Alexander Gustafsson": {
     "name": "Alexander Gustafsson",
@@ -2352,8 +2352,8 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.53,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 7.0,
-    "p4p_rank": 15.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Alexander Hernandez": {
     "name": "Alexander Hernandez",
@@ -2383,7 +2383,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.14,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alexander Munoz": {
@@ -2693,7 +2693,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 0.95,
     "avg_td_pct": 0.44,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Alexis Dufresne": {
@@ -3003,8 +3003,8 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 2.45,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 9.0,
-    "p4p_rank": 15.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Allan Nascimento": {
     "name": "Allan Nascimento",
@@ -3314,7 +3314,7 @@
     "avg_td_landed": 1.02,
     "avg_td_pct": 0.64,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Amanda Nunes": {
     "name": "Amanda Nunes",
@@ -3561,8 +3561,8 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 0.52,
     "avg_td_pct": 0.77,
-    "match_weightclass_rank": 15.0,
-    "p4p_rank": 3.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Andre Ewell": {
     "name": "Andre Ewell",
@@ -3654,7 +3654,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 2.32,
     "avg_td_pct": 0.46,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Andre Lima": {
@@ -3716,7 +3716,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 3.98,
     "avg_td_pct": 0.48,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Andre Petroski": {
@@ -3840,7 +3840,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 1.65,
     "avg_td_pct": 0.52,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Andreas Gustafsson": {
@@ -3964,7 +3964,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.37,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Andrew Craig": {
@@ -4708,8 +4708,8 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 0.61,
     "avg_td_pct": 0.5,
-    "match_weightclass_rank": 15.0,
-    "p4p_rank": 5.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Anthony Rocco Martin": {
     "name": "Anthony Rocco Martin",
@@ -4894,7 +4894,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.43,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Antonio Arroyo": {
@@ -5018,7 +5018,7 @@
     "avg_sub_att": 0.9,
     "avg_td_landed": 3.7,
     "avg_td_pct": 0.44,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Antonio Carvalho": {
@@ -5576,7 +5576,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.95,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ashley Yoder": {
@@ -5855,7 +5855,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.23,
     "avg_td_pct": 0.4,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Austen Lane": {
@@ -6692,7 +6692,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.68,
     "avg_td_pct": 0.34,
-    "match_weightclass_rank": 4.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ben Saunders": {
@@ -6971,8 +6971,8 @@
     "avg_sub_att": 0.7692,
     "avg_td_landed": 2.2308,
     "avg_td_pct": 0.432,
-    "match_weightclass_rank": 5.0,
-    "p4p_rank": 13.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Bentley Syler": {
     "name": "Bentley Syler",
@@ -7095,7 +7095,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.39,
     "avg_td_pct": 0.18,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Bevon Lewis": {
@@ -7467,7 +7467,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 1.23,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Bobby Moffett": {
@@ -7839,7 +7839,7 @@
     "avg_sub_att": 0.1538,
     "avg_td_landed": 1.4615,
     "avg_td_pct": 0.361,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Brad Riddell": {
@@ -7870,7 +7870,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.77,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Brad Tavares": {
@@ -7901,7 +7901,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.26,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Bradley Scott": {
@@ -8088,7 +8088,7 @@
     "avg_td_landed": 1.36,
     "avg_td_pct": 0.39,
     "match_weightclass_rank": 6.0,
-    "p4p_rank": 9.0
+    "p4p_rank": null
   },
   "Brandon Royval": {
     "name": "Brandon Royval",
@@ -8335,7 +8335,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.1,
     "avg_td_pct": 0.232,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Brendon Marotte": {
@@ -8428,7 +8428,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 4.29,
     "avg_td_pct": 0.52,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Brian Bowles": {
@@ -8676,7 +8676,7 @@
     "avg_sub_att": 0.9,
     "avg_td_landed": 0.93,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 3.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Brian Stann": {
@@ -9079,7 +9079,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 2.01,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Bruno Souza": {
@@ -9234,7 +9234,7 @@
     "avg_sub_att": 1.2,
     "avg_td_landed": 3.24,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Bubba Bush": {
@@ -9389,7 +9389,7 @@
     "avg_sub_att": 0.5263,
     "avg_td_landed": 1.9474,
     "avg_td_pct": 0.421,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "CJ Keith": {
@@ -9544,8 +9544,8 @@
     "avg_sub_att": 0.2143,
     "avg_td_landed": 2.4286,
     "avg_td_pct": 0.433,
-    "match_weightclass_rank": 2.0,
-    "p4p_rank": 4.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Caio Borralho": {
     "name": "Caio Borralho",
@@ -10040,8 +10040,8 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 3.28,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 0.0,
-    "p4p_rank": 4.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Carli Judice": {
     "name": "Carli Judice",
@@ -10195,7 +10195,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.59,
     "avg_td_pct": 0.46,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Carlos Eduardo Rocha": {
@@ -10629,7 +10629,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.09,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Casey O'Neill": {
@@ -10660,7 +10660,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 1.4,
     "avg_td_pct": 0.34,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cat Zingano": {
@@ -10691,7 +10691,7 @@
     "avg_sub_att": 0.6667,
     "avg_td_landed": 2.1667,
     "avg_td_pct": 0.558,
-    "match_weightclass_rank": 6.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cathal Pendred": {
@@ -11281,7 +11281,7 @@
     "avg_td_landed": 2.29,
     "avg_td_pct": 0.39,
     "match_weightclass_rank": 3.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Charles Radtke": {
     "name": "Charles Radtke",
@@ -12117,7 +12117,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Chris Daukaus": {
@@ -12148,7 +12148,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Chris Dempsey": {
@@ -12303,7 +12303,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.3,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Chris Heatherly": {
@@ -12706,8 +12706,8 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 3.44,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 11.0,
-    "p4p_rank": 3.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Chris de la Rocha": {
     "name": "Chris de la Rocha",
@@ -13079,7 +13079,7 @@
     "avg_td_landed": 0.68,
     "avg_td_pct": 0.25,
     "match_weightclass_rank": 1.0,
-    "p4p_rank": 15.0
+    "p4p_rank": null
   },
   "Claude Patrick": {
     "name": "Claude Patrick",
@@ -13141,7 +13141,7 @@
     "avg_td_landed": 3.13,
     "avg_td_pct": 0.45,
     "match_weightclass_rank": 4.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Claudio Puelles": {
     "name": "Claudio Puelles",
@@ -13295,7 +13295,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 3.13,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Clay Harvison": {
@@ -13512,7 +13512,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 3.89,
     "avg_td_pct": 0.46,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cody East": {
@@ -13574,8 +13574,8 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.85,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 4.0,
-    "p4p_rank": 14.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Cody Gibson": {
     "name": "Cody Gibson",
@@ -13729,7 +13729,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 2.17,
     "avg_td_pct": 0.37,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Colby Covington": {
@@ -14194,7 +14194,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.39,
     "avg_td_pct": 0.31,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cory Hendricks": {
@@ -14411,8 +14411,8 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.66,
     "avg_td_pct": 0.55,
-    "match_weightclass_rank": 0.0,
-    "p4p_rank": 11.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Cristian Quinonez": {
     "name": "Cristian Quinonez",
@@ -14535,7 +14535,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.04,
     "avg_td_pct": 0.5,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cung Le": {
@@ -14690,7 +14690,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 1.8,
     "avg_td_pct": 0.44,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Cyril Asker": {
@@ -15342,7 +15342,7 @@
     "avg_td_landed": 0.8235,
     "avg_td_pct": 0.232,
     "match_weightclass_rank": 13.0,
-    "p4p_rank": 10.0
+    "p4p_rank": null
   },
   "Dan Hooker": {
     "name": "Dan Hooker",
@@ -15713,7 +15713,7 @@
     "avg_sub_att": 0.2222,
     "avg_td_landed": 1.3333,
     "avg_td_pct": 0.24,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Daniel Lacerda": {
@@ -15899,7 +15899,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.51,
     "avg_td_pct": 0.5,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Daniel Santos": {
@@ -16705,7 +16705,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.5,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Darren Elkins": {
@@ -16736,7 +16736,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 2.87,
     "avg_td_pct": 0.34,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Darren Stewart": {
@@ -16829,7 +16829,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.6667,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Darrick Minner": {
@@ -17388,7 +17388,7 @@
     "avg_td_landed": 1.61,
     "avg_td_pct": 0.35,
     "match_weightclass_rank": 6.0,
-    "p4p_rank": 10.0
+    "p4p_rank": null
   },
   "Delson Heleno": {
     "name": "Delson Heleno",
@@ -17573,7 +17573,7 @@
     "avg_sub_att": 0.75,
     "avg_td_landed": 2.875,
     "avg_td_pct": 0.389,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Dennis Buzukja": {
@@ -17666,7 +17666,7 @@
     "avg_sub_att": 0.25,
     "avg_td_landed": 0.65,
     "avg_td_pct": 0.283,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Denys Bondar": {
@@ -18162,7 +18162,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 0.82,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Diego Lopes": {
@@ -18286,7 +18286,7 @@
     "avg_sub_att": 0.9,
     "avg_td_landed": 1.57,
     "avg_td_pct": 0.24,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Dileno Lopes": {
@@ -18597,7 +18597,7 @@
     "avg_td_landed": 2.82,
     "avg_td_pct": 0.42,
     "match_weightclass_rank": 8.0,
-    "p4p_rank": 3.0
+    "p4p_rank": null
   },
   "Dominick Reyes": {
     "name": "Dominick Reyes",
@@ -18751,7 +18751,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.59,
     "avg_td_pct": 0.38,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Don'tale Mayes": {
@@ -18813,7 +18813,7 @@
     "avg_sub_att": 1.2,
     "avg_td_landed": 1.16,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 4.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Dong Hyun Kim": {
@@ -19030,7 +19030,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 0.75,
     "avg_td_pct": 0.37,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Douglas Silva de Andrade": {
@@ -19061,7 +19061,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.54,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Drakkar Klose": {
@@ -19154,7 +19154,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.61,
     "avg_td_pct": 0.16,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Dricus Du Plessis": {
@@ -19340,7 +19340,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.32,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Dustin Kimura": {
@@ -19496,7 +19496,7 @@
     "avg_td_landed": 1.15,
     "avg_td_pct": 0.35,
     "match_weightclass_rank": 6.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Dustin Stoltzfus": {
     "name": "Dustin Stoltzfus",
@@ -19682,7 +19682,7 @@
     "avg_td_landed": 1.7143,
     "avg_td_pct": 0.25,
     "match_weightclass_rank": 3.0,
-    "p4p_rank": 7.0
+    "p4p_rank": null
   },
   "Eddie Gordon": {
     "name": "Eddie Gordon",
@@ -19774,7 +19774,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.34,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Eddie Yagin": {
@@ -19898,7 +19898,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.62,
     "avg_td_pct": 0.37,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ednaldo Oliveira": {
@@ -19960,7 +19960,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.43,
     "avg_td_pct": 0.5,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Eduarda Moura": {
@@ -20580,7 +20580,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.2,
     "avg_td_pct": 0.14,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Emily Peters Kagan": {
@@ -20983,7 +20983,7 @@
     "avg_sub_att": 0.7143,
     "avg_td_landed": 0.4286,
     "avg_td_pct": 0.172,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ericka Almeida": {
@@ -21045,7 +21045,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.02,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Erik Perez": {
@@ -21076,7 +21076,7 @@
     "avg_sub_att": 0.125,
     "avg_td_landed": 2.0,
     "avg_td_pct": 0.331,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Erik Silva": {
@@ -21355,7 +21355,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.83,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Evan Elder": {
@@ -21511,7 +21511,7 @@
     "avg_td_landed": 1.71,
     "avg_td_pct": 0.31,
     "match_weightclass_rank": 14.0,
-    "p4p_rank": 4.0
+    "p4p_rank": null
   },
   "Fares Ziam": {
     "name": "Fares Ziam",
@@ -21634,7 +21634,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 1.08,
     "avg_td_pct": 0.28,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Felicia Spencer": {
@@ -22347,7 +22347,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.275,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Francisco Trevino": {
@@ -22409,7 +22409,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.98,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Frank Camacho": {
@@ -22503,7 +22503,7 @@
     "avg_td_landed": 2.29,
     "avg_td_pct": 0.31,
     "match_weightclass_rank": 12.0,
-    "p4p_rank": 10.0
+    "p4p_rank": null
   },
   "Frankie Perez": {
     "name": "Frankie Perez",
@@ -22564,7 +22564,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.77,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Fredson Paixao": {
@@ -22781,7 +22781,7 @@
     "avg_sub_att": 0.5238,
     "avg_td_landed": 1.0952,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Gabriel Miranda": {
@@ -22967,7 +22967,7 @@
     "avg_sub_att": 2.8,
     "avg_td_landed": 8.4,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Gaetano Pirrello": {
@@ -23494,8 +23494,8 @@
     "avg_sub_att": 1.0952,
     "avg_td_landed": 4.1429,
     "avg_td_pct": 0.729,
-    "match_weightclass_rank": 0.0,
-    "p4p_rank": 2.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Gerald Harris": {
     "name": "Gerald Harris",
@@ -23649,7 +23649,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 1.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Gian Villante": {
@@ -23680,7 +23680,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.45,
     "avg_td_pct": 0.23,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Gianni Vazquez": {
@@ -23804,7 +23804,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.64,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 4.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Gilbert Smith": {
@@ -23959,7 +23959,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 4.34,
     "avg_td_pct": 0.52,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Glaico Franca": {
@@ -24084,7 +24084,7 @@
     "avg_td_landed": 2.11,
     "avg_td_pct": 0.33,
     "match_weightclass_rank": 2.0,
-    "p4p_rank": 8.0
+    "p4p_rank": null
   },
   "Godofredo Pepey": {
     "name": "Godofredo Pepey",
@@ -24238,7 +24238,7 @@
     "avg_sub_att": 0.6316,
     "avg_td_landed": 2.6316,
     "avg_td_pct": 0.45,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Greg Hardy": {
@@ -24517,7 +24517,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 2.0,
     "avg_td_pct": 0.52,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Guram Kutateladze": {
@@ -24641,7 +24641,7 @@
     "avg_sub_att": 0.4286,
     "avg_td_landed": 2.8571,
     "avg_td_pct": 0.38,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Hailey Cowan": {
@@ -25075,7 +25075,7 @@
     "avg_sub_att": 0.1818,
     "avg_td_landed": 1.3636,
     "avg_td_pct": 0.383,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Hector Sandoval": {
@@ -25262,7 +25262,7 @@
     "avg_td_landed": 1.78,
     "avg_td_pct": 0.29,
     "match_weightclass_rank": 10.0,
-    "p4p_rank": 3.0
+    "p4p_rank": null
   },
   "Henry Martinez": {
     "name": "Henry Martinez",
@@ -25386,7 +25386,7 @@
     "avg_td_landed": 0.87,
     "avg_td_pct": 0.3,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 15.0
+    "p4p_rank": null
   },
   "Horacio Gutierrez": {
     "name": "Horacio Gutierrez",
@@ -25757,7 +25757,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 1.02,
     "avg_td_pct": 0.17,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ian Loveland": {
@@ -26191,7 +26191,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 1.96,
     "avg_td_pct": 0.61,
-    "match_weightclass_rank": 0.0,
+    "match_weightclass_rank": null,
     "p4p_rank": 3.0
   },
   "Iliarde Santos": {
@@ -26253,7 +26253,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 2.11,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 9.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Imanol Rodriguez": {
@@ -26378,7 +26378,7 @@
     "avg_td_landed": 0.15,
     "avg_td_pct": 0.5,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 15.0
+    "p4p_rank": null
   },
   "Irina Alekseeva": {
     "name": "Irina Alekseeva",
@@ -26625,7 +26625,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 3.1,
     "avg_td_pct": 0.56,
-    "match_weightclass_rank": 0.0,
+    "match_weightclass_rank": null,
     "p4p_rank": 2.0
   },
   "Ismael Bonfim": {
@@ -26718,8 +26718,8 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.05,
     "avg_td_pct": 0.09,
-    "match_weightclass_rank": 2.0,
-    "p4p_rank": 13.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Issei Tamura": {
     "name": "Issei Tamura",
@@ -26811,7 +26811,7 @@
     "avg_sub_att": 0.4706,
     "avg_td_landed": 0.9412,
     "avg_td_pct": 0.362,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ivan Erslan": {
@@ -26904,7 +26904,7 @@
     "avg_sub_att": 0.625,
     "avg_td_landed": 0.25,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ivana Petrovic": {
@@ -27183,7 +27183,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.48,
     "avg_td_pct": 0.29,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jack Jenkins": {
@@ -27307,7 +27307,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 3.22,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jackson McVey": {
@@ -27679,7 +27679,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.15,
     "avg_td_pct": 0.353,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jake Hadley": {
@@ -27896,7 +27896,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 0.75,
     "avg_td_pct": 0.55,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jamahal Hill": {
@@ -28361,7 +28361,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 0.26,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "James Wilks": {
@@ -28641,7 +28641,7 @@
     "avg_td_landed": 0.98,
     "avg_td_pct": 0.48,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Jaqueline Amorim": {
     "name": "Jaqueline Amorim",
@@ -29136,7 +29136,7 @@
     "avg_sub_att": 1.625,
     "avg_td_landed": 1.25,
     "avg_td_pct": 0.301,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jason MacDonald": {
@@ -30035,7 +30035,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.11,
     "avg_td_pct": 0.38,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jerome Rivera": {
@@ -30128,7 +30128,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.6667,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jesse Bongfeldt": {
@@ -30376,7 +30376,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.0,
     "avg_td_pct": 0.2,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jessica Andrade": {
@@ -30408,7 +30408,7 @@
     "avg_td_landed": 2.1,
     "avg_td_pct": 0.54,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Jessica Eye": {
     "name": "Jessica Eye",
@@ -30439,7 +30439,7 @@
     "avg_td_landed": 0.58,
     "avg_td_pct": 0.4,
     "match_weightclass_rank": 10.0,
-    "p4p_rank": 12.0
+    "p4p_rank": null
   },
   "Jessica Penne": {
     "name": "Jessica Penne",
@@ -30469,7 +30469,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 1.29,
     "avg_td_pct": 0.18,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jessica Rakoczy": {
@@ -30531,7 +30531,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 1.66,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 9.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jessin Ayari": {
@@ -30686,7 +30686,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jianping Yang": {
@@ -30810,7 +30810,7 @@
     "avg_sub_att": 1.7,
     "avg_td_landed": 1.5,
     "avg_td_pct": 0.45,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jimi Manuwa": {
@@ -30903,7 +30903,7 @@
     "avg_sub_att": 2.0,
     "avg_td_landed": 4.39,
     "avg_td_pct": 0.52,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jimmy Flick": {
@@ -31213,8 +31213,8 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.27,
     "avg_td_pct": 0.62,
-    "match_weightclass_rank": 4.0,
-    "p4p_rank": 5.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Joanne Calderwood": {
     "name": "Joanne Calderwood",
@@ -31275,7 +31275,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 1.52,
     "avg_td_pct": 0.55,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Joao Zeferino": {
@@ -32701,7 +32701,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.22,
     "avg_td_pct": 0.2,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Johnny Munoz": {
@@ -32794,8 +32794,8 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 3.05,
     "avg_td_pct": 0.31,
-    "match_weightclass_rank": 6.0,
-    "p4p_rank": 12.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Jon Delos Reyes": {
     "name": "Jon Delos Reyes",
@@ -33352,7 +33352,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.75,
     "avg_td_pct": 0.28,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jordan Griffin": {
@@ -33476,7 +33476,7 @@
     "avg_sub_att": 0.25,
     "avg_td_landed": 1.375,
     "avg_td_pct": 0.314,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Jordan Rinaldi": {
@@ -33786,8 +33786,8 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.47,
     "avg_td_pct": 0.51,
-    "match_weightclass_rank": 5.0,
-    "p4p_rank": 14.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Jose Daniel Medina": {
     "name": "Jose Daniel Medina",
@@ -34530,7 +34530,7 @@
     "avg_sub_att": 0.2917,
     "avg_td_landed": 1.6667,
     "avg_td_pct": 0.467,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Josh Neer": {
@@ -34964,7 +34964,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Josias Musasa": {
@@ -35305,7 +35305,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.6667,
     "avg_td_pct": 0.385,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Juliana Miller": {
@@ -35398,7 +35398,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 2.0,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Julija Stoliarenko": {
@@ -35646,7 +35646,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.54,
     "avg_td_pct": 0.37,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Junior Assuncao": {
@@ -35708,7 +35708,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 1.08,
     "avg_td_pct": 0.6,
-    "match_weightclass_rank": 5.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Junior Hernandez": {
@@ -35926,7 +35926,7 @@
     "avg_td_landed": 0.33,
     "avg_td_pct": 0.4,
     "match_weightclass_rank": 4.0,
-    "p4p_rank": 7.0
+    "p4p_rank": null
   },
   "Justin Jaynes": {
     "name": "Justin Jaynes",
@@ -36514,7 +36514,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.5,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Kalinn Williams": {
@@ -36608,7 +36608,7 @@
     "avg_td_landed": 2.79,
     "avg_td_pct": 0.44,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 7.0
+    "p4p_rank": null
   },
   "Kamuela Kirk": {
     "name": "Kamuela Kirk",
@@ -36917,7 +36917,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.36,
     "avg_td_pct": 0.23,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Katlyn Cerminara": {
@@ -36979,8 +36979,8 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 0.31,
     "avg_td_pct": 0.15,
-    "match_weightclass_rank": 2.0,
-    "p4p_rank": 10.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Katsunori Kikuno": {
     "name": "Katsunori Kikuno",
@@ -37413,7 +37413,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.01,
     "avg_td_pct": 0.34,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ken Stone": {
@@ -37909,7 +37909,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 3.18,
     "avg_td_pct": 0.43,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Kevin Natividad": {
@@ -38374,7 +38374,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 1.31,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Kiru Sahota": {
@@ -38715,7 +38715,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.33,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Krzysztof Soszynski": {
@@ -39490,8 +39490,8 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.09,
     "avg_td_pct": 0.24,
-    "match_weightclass_rank": 4.0,
-    "p4p_rank": 13.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Lavar Johnson": {
     "name": "Lavar Johnson",
@@ -39708,7 +39708,7 @@
     "avg_td_landed": 1.25,
     "avg_td_pct": 0.37,
     "match_weightclass_rank": 4.0,
-    "p4p_rank": 12.0
+    "p4p_rank": null
   },
   "Leonard Garcia": {
     "name": "Leonard Garcia",
@@ -39955,7 +39955,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Levan Makashvili": {
@@ -40048,7 +40048,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.19,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Liana Jojua": {
@@ -40296,7 +40296,7 @@
     "avg_sub_att": 1.4,
     "avg_td_landed": 2.54,
     "avg_td_pct": 0.45,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Liz Carmouche": {
@@ -40482,7 +40482,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.1111,
     "avg_td_pct": 0.056,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Losene Keita": {
@@ -40606,7 +40606,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.5,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Louis Smolka": {
@@ -40637,7 +40637,7 @@
     "avg_sub_att": 1.8,
     "avg_td_landed": 1.69,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Luan Chagas": {
@@ -40978,7 +40978,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.31,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Lucio Linhares": {
@@ -41567,8 +41567,8 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.29,
-    "match_weightclass_rank": 2.0,
-    "p4p_rank": 3.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Luke Sanders": {
     "name": "Luke Sanders",
@@ -41816,7 +41816,7 @@
     "avg_td_landed": 0.93,
     "avg_td_pct": 0.18,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Macy Chiasson": {
     "name": "Macy Chiasson",
@@ -42807,7 +42807,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.66,
     "avg_td_pct": 0.43,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Marc Diakiese": {
@@ -43117,7 +43117,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.3,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Marcin Wrzosek": {
@@ -43645,7 +43645,7 @@
     "avg_td_landed": 0.27,
     "avg_td_pct": 0.5,
     "match_weightclass_rank": 9.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Mario Bautista": {
     "name": "Mario Bautista",
@@ -43892,7 +43892,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.66,
     "avg_td_pct": 0.15,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mark Eddiva": {
@@ -44109,7 +44109,7 @@
     "avg_sub_att": 0.3571,
     "avg_td_landed": 1.3571,
     "avg_td_pct": 0.219,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mark Scanlon": {
@@ -44574,7 +44574,7 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.24,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Masanori Kanehara": {
@@ -44915,7 +44915,7 @@
     "avg_sub_att": 1.3,
     "avg_td_landed": 1.68,
     "avg_td_pct": 0.46,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Matt Dwyer": {
@@ -44977,7 +44977,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 2.34,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Matt Grice": {
@@ -45225,7 +45225,7 @@
     "avg_sub_att": 1.2,
     "avg_td_landed": 0.6,
     "avg_td_pct": 0.45,
-    "match_weightclass_rank": 9.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Matt Serra": {
@@ -45380,7 +45380,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 2.2,
     "avg_td_pct": 0.7,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Matthew Riddle": {
@@ -45473,7 +45473,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mauricio Rua": {
@@ -45504,7 +45504,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 2.01,
     "avg_td_pct": 0.48,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mauricio Ruffy": {
@@ -45752,7 +45752,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 1.56,
     "avg_td_pct": 0.45,
-    "match_weightclass_rank": 5.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mayra Bueno Silva": {
@@ -46000,7 +46000,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 2.03,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Melquizael Costa": {
@@ -46187,7 +46187,7 @@
     "avg_td_landed": 0.9286,
     "avg_td_pct": 0.239,
     "match_weightclass_rank": 2.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Michael Chandler": {
     "name": "Michael Chandler",
@@ -46248,7 +46248,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 3.11,
     "avg_td_pct": 0.47,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Michael Graves": {
@@ -46310,7 +46310,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.57,
     "avg_td_pct": 0.38,
-    "match_weightclass_rank": 5.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Michael Kuiper": {
@@ -46651,7 +46651,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 1.21,
     "avg_td_pct": 0.56,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Michel Prazeres": {
@@ -46775,7 +46775,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 1.4,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Michelle Waterson-Gomez": {
@@ -47488,7 +47488,7 @@
     "avg_sub_att": 0.7778,
     "avg_td_landed": 0.8889,
     "avg_td_pct": 0.211,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mike Rhodes": {
@@ -47922,7 +47922,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 0.7,
     "avg_td_pct": 0.131,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Miranda Granger": {
@@ -48046,7 +48046,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 3.32,
     "avg_td_pct": 0.47,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Misha Cirkunov": {
@@ -48077,7 +48077,7 @@
     "avg_sub_att": 1.7,
     "avg_td_landed": 4.15,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mitch Clarke": {
@@ -48139,7 +48139,7 @@
     "avg_sub_att": 1.1429,
     "avg_td_landed": 0.8571,
     "avg_td_pct": 0.301,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Mitch Ramirez": {
@@ -48418,7 +48418,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 1.78,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Montana De La Rosa": {
@@ -48449,7 +48449,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 1.85,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Montel Jackson": {
@@ -48945,7 +48945,7 @@
     "avg_sub_att": 0.1818,
     "avg_td_landed": 1.4545,
     "avg_td_pct": 0.451,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Na Liang": {
@@ -49348,7 +49348,7 @@
     "avg_sub_att": 1.3,
     "avg_td_landed": 1.05,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 6.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Nate Landwehr": {
@@ -49689,7 +49689,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 2.17,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Neil Seery": {
@@ -49875,7 +49875,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.28,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 3.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Nick Fiore": {
@@ -50309,7 +50309,7 @@
     "avg_sub_att": 1.2,
     "avg_td_landed": 3.41,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 9.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Nikita Krylov": {
@@ -50557,8 +50557,8 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.24,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 5.0,
-    "p4p_rank": 12.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Ning Guangyou": {
     "name": "Ning Guangyou",
@@ -51394,7 +51394,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 1.09,
     "avg_td_pct": 0.36,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ozzy Diaz": {
@@ -51549,7 +51549,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.31,
     "avg_td_pct": 0.33,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Pannie Kianzad": {
@@ -51766,7 +51766,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.8,
     "avg_td_pct": 0.214,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Pat Sabatini": {
@@ -51952,7 +51952,7 @@
     "avg_sub_att": 0.0833,
     "avg_td_landed": 2.8333,
     "avg_td_pct": 0.303,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Patrick Walsh": {
@@ -52107,7 +52107,7 @@
     "avg_sub_att": 1.3,
     "avg_td_landed": 1.43,
     "avg_td_pct": 0.18,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Paul Daley": {
@@ -52510,7 +52510,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.48,
     "avg_td_pct": 0.16,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Peggy Morgan": {
@@ -52697,7 +52697,7 @@
     "avg_td_landed": 1.7,
     "avg_td_pct": 0.49,
     "match_weightclass_rank": 3.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Phil Baroni": {
     "name": "Phil Baroni",
@@ -53533,8 +53533,8 @@
     "avg_sub_att": 0.6,
     "avg_td_landed": 1.95,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 11.0,
-    "p4p_rank": 12.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Rafael Estevam": {
     "name": "Rafael Estevam",
@@ -53657,7 +53657,7 @@
     "avg_sub_att": 0.4375,
     "avg_td_landed": 2.25,
     "avg_td_pct": 0.273,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Rafael Tobias": {
@@ -53967,7 +53967,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.12,
     "avg_td_pct": 0.28,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Randy Brown": {
@@ -54091,7 +54091,7 @@
     "avg_sub_att": 1.8,
     "avg_td_landed": 2.73,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Raoni Barcelos": {
@@ -54153,7 +54153,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 1.65,
     "avg_td_pct": 0.39,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Raphael Pessoa": {
@@ -54308,7 +54308,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 2.4091,
     "avg_td_pct": 0.349,
-    "match_weightclass_rank": 7.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Rashid Magomedov": {
@@ -54339,7 +54339,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.8,
     "avg_td_pct": 0.4,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Raul Rosas Jr.": {
@@ -54401,7 +54401,7 @@
     "avg_sub_att": 0.2,
     "avg_td_landed": 0.65,
     "avg_td_pct": 0.23,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ravena Oliveira": {
@@ -54463,7 +54463,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 4.26,
     "avg_td_pct": 0.51,
-    "match_weightclass_rank": 3.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ray Rodriguez": {
@@ -54680,8 +54680,8 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 1.49,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 1.0,
-    "p4p_rank": 12.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Renato Moicano": {
     "name": "Renato Moicano",
@@ -54990,7 +54990,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.63,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ricardo Ramos": {
@@ -55393,7 +55393,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 4.49,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ricky Turcios": {
@@ -55610,7 +55610,7 @@
     "avg_sub_att": 1.125,
     "avg_td_landed": 2.25,
     "avg_td_pct": 0.42,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Rob Broughton": {
@@ -55827,8 +55827,8 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.65,
     "avg_td_pct": 0.64,
-    "match_weightclass_rank": 14.0,
-    "p4p_rank": 4.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Robelis Despaigne": {
     "name": "Robelis Despaigne",
@@ -56014,7 +56014,7 @@
     "avg_td_landed": 0.73,
     "avg_td_pct": 0.38,
     "match_weightclass_rank": 5.0,
-    "p4p_rank": 15.0
+    "p4p_rank": null
   },
   "Roberto Romero": {
     "name": "Roberto Romero",
@@ -56819,7 +56819,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.14,
     "avg_td_pct": 0.47,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Roman Salazar": {
@@ -56944,7 +56944,7 @@
     "avg_td_landed": 1.1429,
     "avg_td_pct": 0.393,
     "match_weightclass_rank": 1.0,
-    "p4p_rank": 4.0
+    "p4p_rank": null
   },
   "Rong Zhu": {
     "name": "Rong Zhu",
@@ -57470,7 +57470,7 @@
     "avg_sub_att": 0.0556,
     "avg_td_landed": 0.8333,
     "avg_td_pct": 0.153,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Royston Wee": {
@@ -57625,7 +57625,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 3.95,
     "avg_td_pct": 0.41,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ryan Bader": {
@@ -57904,7 +57904,7 @@
     "avg_sub_att": 0.2222,
     "avg_td_landed": 2.3333,
     "avg_td_pct": 0.311,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ryan Loder": {
@@ -58028,7 +58028,7 @@
     "avg_sub_att": 1.8,
     "avg_td_landed": 1.3,
     "avg_td_pct": 0.34,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sabah Homasi": {
@@ -58183,7 +58183,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 0.86,
     "avg_td_pct": 0.15,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Saidyokub Kakhramonov": {
@@ -58338,7 +58338,7 @@
     "avg_sub_att": 0.1,
     "avg_td_landed": 0.06,
     "avg_td_pct": 0.14,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sam Hughes": {
@@ -58555,7 +58555,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.6,
     "avg_td_pct": 0.27,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Saparbeg Safarov": {
@@ -58741,7 +58741,7 @@
     "avg_sub_att": 0.9,
     "avg_td_landed": 0.77,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sasha Palatnikov": {
@@ -58896,7 +58896,7 @@
     "avg_sub_att": 0.1818,
     "avg_td_landed": 1.7273,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sean Brady": {
@@ -59021,7 +59021,7 @@
     "avg_td_landed": 0.24,
     "avg_td_pct": 0.42,
     "match_weightclass_rank": 3.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Sean Pierson": {
     "name": "Sean Pierson",
@@ -59207,7 +59207,7 @@
     "avg_td_landed": 0.71,
     "avg_td_pct": 0.64,
     "match_weightclass_rank": 3.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Sean Woodson": {
     "name": "Sean Woodson",
@@ -60260,7 +60260,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Shauna Bannon": {
@@ -60663,7 +60663,7 @@
     "avg_sub_att": 0.3,
     "avg_td_landed": 1.9,
     "avg_td_pct": 0.44,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Silvana Gomez Juarez": {
@@ -60818,7 +60818,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.3333,
     "avg_td_pct": 0.7,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sodiq Yusuff": {
@@ -60849,7 +60849,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 0.36,
     "avg_td_pct": 0.23,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Song Kenan": {
@@ -61066,7 +61066,7 @@
     "avg_sub_att": 1.7,
     "avg_td_landed": 0.58,
     "avg_td_pct": 0.5,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Stephan Bonnar": {
@@ -61314,7 +61314,7 @@
     "avg_sub_att": 0.4,
     "avg_td_landed": 1.15,
     "avg_td_pct": 0.27,
-    "match_weightclass_rank": 8.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Steve Garcia": {
@@ -61718,7 +61718,7 @@
     "avg_td_landed": 1.74,
     "avg_td_pct": 0.34,
     "match_weightclass_rank": 8.0,
-    "p4p_rank": 3.0
+    "p4p_rank": null
   },
   "Su Mudaerji": {
     "name": "Su Mudaerji",
@@ -61903,7 +61903,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.67,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Sung Bin Jo": {
@@ -62028,7 +62028,7 @@
     "avg_td_landed": 1.56,
     "avg_td_pct": 0.3,
     "match_weightclass_rank": 2.0,
-    "p4p_rank": 5.0
+    "p4p_rank": null
   },
   "TJ Grant": {
     "name": "TJ Grant",
@@ -63236,7 +63236,7 @@
     "avg_sub_att": 1.0,
     "avg_td_landed": 1.75,
     "avg_td_pct": 0.274,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Themba Gorimbo": {
@@ -63298,7 +63298,7 @@
     "avg_sub_att": 0.31,
     "avg_td_landed": 0.71,
     "avg_td_pct": 0.32,
-    "match_weightclass_rank": 12.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Thiago Moises": {
@@ -63329,7 +63329,7 @@
     "avg_sub_att": 1.1,
     "avg_td_landed": 1.31,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Thiago Perpetuo": {
@@ -63515,7 +63515,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.17,
     "avg_td_pct": 0.14,
-    "match_weightclass_rank": 10.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Thomas Gifford": {
@@ -63670,7 +63670,7 @@
     "avg_sub_att": 0.4783,
     "avg_td_landed": 0.913,
     "avg_td_pct": 0.171,
-    "match_weightclass_rank": 13.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Tim Credeur": {
@@ -64538,8 +64538,8 @@
     "avg_sub_att": 0.9,
     "avg_td_landed": 0.39,
     "avg_td_pct": 0.35,
-    "match_weightclass_rank": 7.0,
-    "p4p_rank": 10.0
+    "match_weightclass_rank": null,
+    "p4p_rank": null
   },
   "Tony Gravely": {
     "name": "Tony Gravely",
@@ -65314,7 +65314,7 @@
     "avg_td_landed": 1.06,
     "avg_td_pct": 0.4,
     "match_weightclass_rank": 7.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Tyson Griffin": {
     "name": "Tyson Griffin",
@@ -65375,7 +65375,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 0.0,
     "avg_td_pct": 0.0,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Tyson Pedro": {
@@ -65406,7 +65406,7 @@
     "avg_sub_att": 0.8,
     "avg_td_landed": 0.76,
     "avg_td_pct": 0.3,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Ulka Sasaki": {
@@ -65593,7 +65593,7 @@
     "avg_td_landed": 1.59,
     "avg_td_pct": 0.312,
     "match_weightclass_rank": 12.0,
-    "p4p_rank": 13.0
+    "p4p_rank": null
   },
   "Uros Medic": {
     "name": "Uros Medic",
@@ -66057,7 +66057,7 @@
     "avg_sub_att": 0.7,
     "avg_td_landed": 0.9,
     "avg_td_pct": 0.48,
-    "match_weightclass_rank": 14.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Victor Altamirano": {
@@ -66709,7 +66709,7 @@
     "avg_td_landed": 0.24,
     "avg_td_pct": 0.11,
     "match_weightclass_rank": 9.0,
-    "p4p_rank": 14.0
+    "p4p_rank": null
   },
   "Vitor Miranda": {
     "name": "Vitor Miranda",
@@ -67452,7 +67452,7 @@
     "avg_sub_att": 0.0,
     "avg_td_landed": 1.6667,
     "avg_td_pct": 0.22,
-    "match_weightclass_rank": 11.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Will Campuzano": {
@@ -68041,7 +68041,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 0.12,
     "avg_td_pct": 0.25,
-    "match_weightclass_rank": 15.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Yanis Ghemmouri": {
@@ -68754,7 +68754,7 @@
     "avg_sub_att": 0.45,
     "avg_td_landed": 1.65,
     "avg_td_pct": 0.368,
-    "match_weightclass_rank": 3.0,
+    "match_weightclass_rank": null,
     "p4p_rank": null
   },
   "Yusuke Kasuya": {
@@ -69343,7 +69343,7 @@
     "avg_sub_att": 0.5,
     "avg_td_landed": 1.96,
     "avg_td_pct": 0.44,
-    "match_weightclass_rank": 0.0,
+    "match_weightclass_rank": null,
     "p4p_rank": 2.0
   },
   "Zu Anyanwu": {

@@ -24,6 +24,8 @@ RAW_FIELDS = [
     "Reach_cms", "Weight_lbs", "age",
 ]
 
+RANK_FIELDS = ["match_weightclass_rank", "p4p_rank"]
+
 
 def melt_side(df, side):
     cols = {f"{side}_fighter": "fighter_name"}
@@ -39,6 +41,17 @@ def melt_side(df, side):
     return sub
 
 
+def latest_records(long_df):
+    """One row per fighter from fights sorted newest first. A missing stat falls
+    back to the last known value, but a missing rank means the fighter was
+    unranked in that fight, so ranks come only from the most recent one."""
+    by_fighter = long_df.groupby("fighter_name")
+    latest = by_fighter.first()
+    latest[RANK_FIELDS] = by_fighter[RANK_FIELDS].nth(0).set_axis(
+        by_fighter["fighter_name"].nth(0).to_numpy())
+    return latest.reset_index()
+
+
 def main():
     df = pd.read_csv(SRC)
     df["date"] = pd.to_datetime(df["date"], errors="coerce")
@@ -48,7 +61,7 @@ def main():
     long_df["fighter_name"] = long_df["fighter_name"].str.strip()
     long_df = long_df.sort_values("date", ascending=False)
 
-    latest = long_df.groupby("fighter_name", as_index=False).first()
+    latest = latest_records(long_df)
 
     fighters = {}
     for _, row in latest.iterrows():

@@ -3,7 +3,9 @@ Unit + integration tests for predictor.py
 
 """
 import math
+import pandas as pd
 import pytest
+from build_fighter_db import latest_records
 from predictor import UfcPredictor, WEIGHT_CLASSES, STANCES, WEIGHT_ORDER
 
 
@@ -322,3 +324,22 @@ class TestExplanationTexts:
     def test_ranked_favorite_is_not_preferred_over_champion(self, predictor):
         text = self.explain(predictor, {"match_weightclass_rank": 3.0}, {"match_weightclass_rank": 0.0})
         assert "rank" not in text
+
+
+# ---------------------------------------------------------------------------
+# Fighter database
+# ---------------------------------------------------------------------------
+
+class TestLatestRecords:
+
+    def test_old_rank_is_dropped_but_old_stats_are_kept(self):
+        fights = pd.DataFrame([  # newest first
+            {"fighter_name": "B", "match_weightclass_rank": None, "p4p_rank": None, "Reach_cms": None},
+            {"fighter_name": "A", "match_weightclass_rank": 2.0, "p4p_rank": None, "Reach_cms": 190.0},
+            {"fighter_name": "B", "match_weightclass_rank": 5.0, "p4p_rank": 9.0, "Reach_cms": 180.0},
+        ])
+        latest = latest_records(fights).set_index("fighter_name")
+        assert pd.isna(latest.loc["B", "match_weightclass_rank"])
+        assert pd.isna(latest.loc["B", "p4p_rank"])
+        assert latest.loc["B", "Reach_cms"] == 180.0
+        assert latest.loc["A", "match_weightclass_rank"] == 2.0
