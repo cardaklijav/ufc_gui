@@ -18,6 +18,7 @@ IMPUTED_COLS_PATH = resource_path("models/imputed_columns.json")
 FIGHTERS_PATH = resource_path("data/fighters.json")
 
 UNRANKED_SENTINEL = 16.0
+CHAMPION_RANK = 0  # the dataset stores the reigning champion as rank 0
 
 WEIGHT_ORDER = [
     "Women's Strawweight", "Women's Flyweight", "Women's Bantamweight", "Women's Featherweight",
@@ -101,8 +102,8 @@ class UfcPredictor:
 
         r1_rank = self._g(f1, "match_weightclass_rank", None)
         r2_rank = self._g(f2, "match_weightclass_rank", None)
-        r1_rank = UNRANKED_SENTINEL if r1_rank in (None, 0) else r1_rank
-        r2_rank = UNRANKED_SENTINEL if r2_rank in (None, 0) else r2_rank
+        r1_rank = UNRANKED_SENTINEL if r1_rank is None else r1_rank
+        r2_rank = UNRANKED_SENTINEL if r2_rank is None else r2_rank
         row["rank_dif"] = r2_rank - r1_rank
 
         p4p1 = 1 if self._g(f1, "p4p_rank", None) else 0
@@ -252,11 +253,14 @@ class UfcPredictor:
 
         rank_fav = favored.get("match_weightclass_rank")
         rank_other = other.get("match_weightclass_rank")
-        if rank_fav and rank_other and rank_fav < rank_other:
+        if rank_fav == CHAMPION_RANK and rank_other != CHAMPION_RANK:
+            candidates.append((importances.get("rank_dif", 0) + 0.05,
+                               f"{fav_name} is the champion of his category, and {other_name} isn't."))
+        elif rank_fav is not None and rank_other is not None and rank_fav < rank_other:
             candidates.append((importances.get("rank_dif", 0) + 0.05,
                                f"{fav_name} has a higher rank in his category (#{int(rank_fav)}) "
                                f"od {other_name} (#{int(rank_other)})."))
-        elif rank_fav and not rank_other:
+        elif rank_fav is not None and rank_other is None:
             candidates.append((importances.get("rank_dif", 0) + 0.05,
                                f"{fav_name} is ranked top 15 in his category, and {other_name} isn't."))
 

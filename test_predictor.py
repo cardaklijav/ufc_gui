@@ -205,6 +205,14 @@ class TestRankAndP4P:
         row = bare_predictor.build_feature_row(f1, f2, "Lightweight", False, 3)
         assert row["rank_dif"] == 0
 
+    def test_champion_rank_zero_is_not_unranked(self, bare_predictor):
+        # The dataset stores champions as rank 0, and the model was trained
+        # on that value.
+        f1 = make_fighter(match_weightclass_rank=0.0)   # champion
+        f2 = make_fighter(match_weightclass_rank=None)  # unranked
+        row = bare_predictor.build_feature_row(f1, f2, "Lightweight", False, 3)
+        assert row["rank_dif"] == 16
+
     def test_p4p_flags(self, bare_predictor):
         f1 = make_fighter(p4p_rank=3)
         f2 = make_fighter(p4p_rank=None)
@@ -294,3 +302,23 @@ class TestPredictIntegration:
         names = predictor.fighter_names()
         result = predictor.predict(names[0], names[1])
         assert len(result["reasons"]) > 0
+
+
+# ---------------------------------------------------------------------------
+# Explanation texts
+# ---------------------------------------------------------------------------
+
+class TestExplanationTexts:
+
+    def explain(self, predictor, favored, other):
+        f1 = make_fighter(name="Favorite", **favored)
+        f2 = make_fighter(name="Underdog", **other)
+        return " ".join(predictor.explain({}, f1, f2, 0.6, 0.4))
+
+    def test_champion_is_called_champion(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 0.0}, {"match_weightclass_rank": 3.0})
+        assert "Favorite is the champion" in text
+
+    def test_ranked_favorite_is_not_preferred_over_champion(self, predictor):
+        text = self.explain(predictor, {"match_weightclass_rank": 3.0}, {"match_weightclass_rank": 0.0})
+        assert "rank" not in text
