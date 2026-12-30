@@ -300,6 +300,11 @@ class TestPredictIntegration:
         with pytest.raises(KeyError):
             predictor.predict("Definitely Not A Real Fighter Name", names[0])
 
+    def test_unknown_weight_class_raises(self, predictor):
+        names = predictor.fighter_names()
+        with pytest.raises(ValueError):
+            predictor.predict(names[0], names[1], weight_class="Lightwieght")
+
     def test_explanation_is_never_empty(self, predictor):
         names = predictor.fighter_names()
         result = predictor.predict(names[0], names[1])

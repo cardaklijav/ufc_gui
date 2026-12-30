@@ -156,7 +156,7 @@ entry2.set("Tom Aspinall" if "Tom Aspinall" in fighter_names else "")
 frame_settings = ctk.CTkFrame(app, fg_color="transparent")
 frame_settings.pack(fill="x", padx=20, pady=10)
 
-combo_weight = ctk.CTkComboBox(frame_settings, values=WEIGHT_CLASSES, width=170)
+combo_weight = ctk.CTkComboBox(frame_settings, values=WEIGHT_CLASSES, width=170, state="readonly")
 combo_weight.set("Heavyweight")
 combo_weight.pack(side="left")
 
@@ -251,4 +251,5 @@ def on_predict():
 
 btn_predict.configure(command=on_predict)
 
-app.mainloop()
+if __name__ == "__main__":
+    app.mainloop()
