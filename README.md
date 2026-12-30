@@ -40,6 +40,8 @@ ufc_gui/
 ├── test_predictor.py     # pytest unit and integration tests (31 tests)
 ├── UFCPredictor.spec     # PyInstaller configuration
 ├── requirements.txt
+├── evaluate.py           # measures the accuracy of the predictions
+├── test_evaluate.py      # tests of evaluate.py (4 tests)
 ├── models/               # copies of the UFCmodel Kaggle model artifacts
 └── data/
     ├── ufc-master.csv
@@ -68,6 +70,17 @@ pytest test_predictor.py -v
 ```
 
 The 31 tests cover feature sign conventions, one-hot encoding, rank and gender handling, explanation texts, the fighter database, and, against the real model, order independence, valid probabilities and the cross-division adjustment.
+
+## Measuring the accuracy
+
+`evaluate.py` runs the application's own prediction code on the 1,434 test fights of the notebook's random split, with the statistics the fighters had before each fight. It takes about 20 seconds on four cores. To see whether a change helps, save the predictions before it and compare after it:
+
+```bash
+python evaluate.py --save before.csv
+python evaluate.py --compare before.csv
+```
+
+The comparison is made fight by fight, with a 95% bootstrap interval that shows whether the difference is larger than chance. The current result is 62.1% accuracy and a log loss of 0.6557.
 
 ## Building a standalone executable
 
