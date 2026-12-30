@@ -41,3 +41,17 @@ def test_invalid_selection_clears_the_previous_result(gui, name1, name2):
     assert gui.result_title.cget("text").startswith("Pick ")
     assert not any(label.cget("text") for label in labels)
     assert gui.bar1.get() == gui.bar2.get() == 0
+
+
+def test_enter_picks_the_first_visible_suggestion(gui):
+    gui.entry1.set("volkanovsk")
+    gui.entry1._select_first(None)
+    assert gui.entry1.get() == "Alexander Volkanovski"
+
+
+@pytest.mark.parametrize("text", ["jonqqq", ""])
+def test_enter_without_matches_keeps_the_typed_text(gui, text):
+    gui.entry1.set("jon")  # fills the suggestion list
+    gui.entry1.set(text)   # no match, the list is hidden
+    gui.entry1._select_first(None)
+    assert gui.entry1.get() == text

@@ -106,7 +106,8 @@ class AutocompleteEntry(ctk.CTkFrame):
             self.on_select(value)
 
     def _select_first(self, event):
-        if self.listbox and self.listbox.size() > 0:
+        # a hidden list still holds the suggestions of an earlier text
+        if self.popup and self.popup.state() != "withdrawn" and self.listbox.size() > 0:
             value = self.listbox.get(0)
             self.var.set(value)
             self._hide_popup()
