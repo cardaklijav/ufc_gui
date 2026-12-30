@@ -106,7 +106,8 @@ class AutocompleteEntry(ctk.CTkFrame):
             self.on_select(value)
 
     def _select_first(self, event):
-        if self.listbox and self.listbox.size() > 0:
+        # a hidden list still holds the suggestions of an earlier text
+        if self.popup and self.popup.state() != "withdrawn" and self.listbox.size() > 0:
             value = self.listbox.get(0)
             self.var.set(value)
             self._hide_popup()
@@ -156,7 +157,7 @@ entry2.set("Tom Aspinall" if "Tom Aspinall" in fighter_names else "")
 frame_settings = ctk.CTkFrame(app, fg_color="transparent")
 frame_settings.pack(fill="x", padx=20, pady=10)
 
-combo_weight = ctk.CTkComboBox(frame_settings, values=WEIGHT_CLASSES, width=170)
+combo_weight = ctk.CTkComboBox(frame_settings, values=WEIGHT_CLASSES, width=170, state="readonly")
 combo_weight.set("Heavyweight")
 combo_weight.pack(side="left")
 
@@ -210,15 +211,25 @@ reasons_label = ctk.CTkLabel(frame_result, text="", justify="left", anchor="w", 
 reasons_label.pack(fill="x", padx=15, pady=(0, 15))
 
 
+def show_error(message):
+    """Shows the message and clears the previous result, so that it cannot be
+    mistaken for the current selection."""
+    result_title.configure(text=message, text_color="red")
+    for label in (warning_label, bar1_label, bar2_label, reasons_label):
+        label.configure(text="")
+    bar1.set(0)
+    bar2.set(0)
+
+
 def on_predict():
     name1 = entry1.get()
     name2 = entry2.get()
 
     if name1 not in fighter_names or name2 not in fighter_names:
-        result_title.configure(text="Pick fighters from the list (click a suggestion).", text_color="red")
+        show_error("Pick fighters from the list (click a suggestion).")
         return
     if name1 == name2:
-        result_title.configure(text="Pick two different fighters.", text_color="red")
+        show_error("Pick two different fighters.")
         return
 
     result = predictor.predict(
@@ -251,4 +262,5 @@ def on_predict():
 
 btn_predict.configure(command=on_predict)
 
-app.mainloop()
+if __name__ == "__main__":
+    app.mainloop()

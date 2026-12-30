@@ -37,7 +37,8 @@ ufc_gui/
 ├── gui.py                # desktop UI (CustomTkinter)
 ├── predictor.py          # feature construction, model loading, prediction logic
 ├── build_fighter_db.py   # one-time script that builds data/fighters.json
-├── test_predictor.py     # pytest unit and integration tests (31 tests)
+├── test_predictor.py     # pytest unit and integration tests (32 tests)
+├── test_gui.py           # tests of the window (6 tests, skipped without a display)
 ├── UFCPredictor.spec     # PyInstaller configuration
 ├── requirements.txt
 ├── models/               # copies of the UFCmodel Kaggle model artifacts
@@ -64,10 +65,12 @@ python gui.py
 
 ```bash
 pip install pytest
-pytest test_predictor.py -v
+pytest -v
 ```
 
-The 31 tests cover feature sign conventions, one-hot encoding, rank and gender handling, explanation texts, the fighter database, and, against the real model, order independence, valid probabilities and the cross-division adjustment.
+The 32 tests in `test_predictor.py` cover feature sign conventions, one-hot encoding, rank and gender handling, explanation texts, the fighter database, and, against the real model, order independence, valid probabilities and the cross-division adjustment.
+
+The tests in `test_gui.py` open the real window. They are skipped when tkinter or a display is missing; on Linux without a display, run them with `xvfb-run pytest -v`.
 
 ## Building a standalone executable
 

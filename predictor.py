@@ -146,6 +146,10 @@ class UfcPredictor:
         if weight_class is None:
             wcs = sorted(w for w in (f1.get("weight_class"), f2.get("weight_class")) if w)
             weight_class = wcs[0] if wcs else None
+        elif weight_class not in WEIGHT_CLASSES:
+            # an unknown name would leave every weight_class_* column at 0,
+            # which the model reads as Bantamweight
+            raise ValueError(f"Unknown weight class: {weight_class!r}")
 
         row_a = self.build_feature_row(f1, f2, weight_class, title_bout, no_of_rounds)
         row_b = self.build_feature_row(f2, f1, weight_class, title_bout, no_of_rounds)
