@@ -52,6 +52,41 @@ def latest_records(long_df):
     return latest.reset_index()
 
 
+def fighter_record(row):
+    """The fighter dict that predictor.py expects, from one row of melt_side."""
+    return {
+        "name": row["fighter_name"],
+        "last_fight_date": row["date"].strftime("%Y-%m-%d") if pd.notna(row["date"]) else None,
+        "weight_class": row["weight_class"] if pd.notna(row["weight_class"]) else None,
+        "gender": row["gender"] if pd.notna(row["gender"]) else None,
+        "stance": row["Stance"] if pd.notna(row["Stance"]) else "Orthodox",
+        "height_cms": _num(row["Height_cms"]),
+        "reach_cms": _num(row["Reach_cms"]),
+        "age": _num(row["age"]),
+        "current_win_streak": _num(row["current_win_streak"], 0),
+        "current_lose_streak": _num(row["current_lose_streak"], 0),
+        "longest_win_streak": _num(row["longest_win_streak"], 0),
+        "losses": _num(row["losses"], 0),
+        "wins": _num(row["wins"], 0),
+        "draw": _num(row["draw"], 0),
+        "total_rounds_fought": _num(row["total_rounds_fought"], 0),
+        "total_title_bouts": _num(row["total_title_bouts"], 0),
+        "win_by_ko_tko": _num(row["win_by_KO/TKO"], 0),
+        "win_by_submission": _num(row["win_by_Submission"], 0),
+        "win_by_dec_majority": _num(row["win_by_Decision_Majority"], 0),
+        "win_by_dec_split": _num(row["win_by_Decision_Split"], 0),
+        "win_by_dec_unanimous": _num(row["win_by_Decision_Unanimous"], 0),
+        "win_by_tko_doctor": _num(row["win_by_TKO_Doctor_Stoppage"], 0),
+        "avg_sig_str_landed": _num(row["avg_SIG_STR_landed"]),
+        "avg_sig_str_pct": _num(row["avg_SIG_STR_pct"]),
+        "avg_sub_att": _num(row["avg_SUB_ATT"]),
+        "avg_td_landed": _num(row["avg_TD_landed"]),
+        "avg_td_pct": _num(row["avg_TD_pct"]),
+        "match_weightclass_rank": _num(row["match_weightclass_rank"]),
+        "p4p_rank": _num(row["p4p_rank"]),
+    }
+
+
 def main():
     df = pd.read_csv(SRC)
     df["date"] = pd.to_datetime(df["date"], errors="coerce")
@@ -66,38 +101,7 @@ def main():
     fighters = {}
     for _, row in latest.iterrows():
         name = row["fighter_name"]
-        rec = {
-            "name": name,
-            "last_fight_date": row["date"].strftime("%Y-%m-%d") if pd.notna(row["date"]) else None,
-            "weight_class": row["weight_class"] if pd.notna(row["weight_class"]) else None,
-            "gender": row["gender"] if pd.notna(row["gender"]) else None,
-            "stance": row["Stance"] if pd.notna(row["Stance"]) else "Orthodox",
-            "height_cms": _num(row["Height_cms"]),
-            "reach_cms": _num(row["Reach_cms"]),
-            "age": _num(row["age"]),
-            "current_win_streak": _num(row["current_win_streak"], 0),
-            "current_lose_streak": _num(row["current_lose_streak"], 0),
-            "longest_win_streak": _num(row["longest_win_streak"], 0),
-            "losses": _num(row["losses"], 0),
-            "wins": _num(row["wins"], 0),
-            "draw": _num(row["draw"], 0),
-            "total_rounds_fought": _num(row["total_rounds_fought"], 0),
-            "total_title_bouts": _num(row["total_title_bouts"], 0),
-            "win_by_ko_tko": _num(row["win_by_KO/TKO"], 0),
-            "win_by_submission": _num(row["win_by_Submission"], 0),
-            "win_by_dec_majority": _num(row["win_by_Decision_Majority"], 0),
-            "win_by_dec_split": _num(row["win_by_Decision_Split"], 0),
-            "win_by_dec_unanimous": _num(row["win_by_Decision_Unanimous"], 0),
-            "win_by_tko_doctor": _num(row["win_by_TKO_Doctor_Stoppage"], 0),
-            "avg_sig_str_landed": _num(row["avg_SIG_STR_landed"]),
-            "avg_sig_str_pct": _num(row["avg_SIG_STR_pct"]),
-            "avg_sub_att": _num(row["avg_SUB_ATT"]),
-            "avg_td_landed": _num(row["avg_TD_landed"]),
-            "avg_td_pct": _num(row["avg_TD_pct"]),
-            "match_weightclass_rank": _num(row["match_weightclass_rank"]),
-            "p4p_rank": _num(row["p4p_rank"]),
-        }
-        fighters[name] = rec
+        fighters[name] = fighter_record(row)
 
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(fighters, f, ensure_ascii=False, indent=2)
